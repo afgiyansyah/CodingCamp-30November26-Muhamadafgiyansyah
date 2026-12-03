@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Life Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="wrapper">
+        <div class="top-nav">
+            <button id="themeToggle">Mode Gelap</button>
+        </div>
+
+        <header class="main-header">
+            <h1 id="clock">00:00:00</h1>
+            <p id="greeting">Halo</p>
+            <div class="name-box">
+                <input type="text" id="nameInput" placeholder="Nama kamu...">
+                <button id="saveName">Simpan</button>
+            </div>
+        </header>
+
+        <section class="box timer-box">
+            <h2>Pomodoro Timer</h2>
+            <div id="timerDisplay">25:00</div>
+            <div class="btn-group">
+                <button id="startBtn">Mulai</button>
+                <button id="stopBtn">Berhenti</button>
+                <button id="resetBtn">Reset</button>
+            </div>
+        </section>
+
+        <section class="box todo-box">
+            <h2>Daftar Tugas</h2>
+            <div class="input-row">
+                <input type="text" id="taskInput" placeholder="Tugas baru...">
+                <button id="addTask">Tambah</button>
+            </div>
+            <ul id="taskList"></ul>
+        </section>
+
+        <section class="box links-box">
+            <h2>Tautan Cepat</h2>
+            <div class="input-row">
+                <input type="text" id="linkName" placeholder="Nama Web">
+                <input type="url" id="linkUrl" placeholder="https://...">
+                <button id="addLink">Tambah Web</button>
+            </div>
+            <div id="linksContainer"></div>
+        </section>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
